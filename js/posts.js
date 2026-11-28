@@ -36,6 +36,33 @@ const BLOG_POSTS = [
         `
     }*/
     {
+        id: 3,
+        slug: "sleep-habits",
+        title: "Sophia's Tips for Sure Slumbers",
+        date: "2026-11-28",
+        tags: [],
+        content: `
+            <p>I was talking with a friend recently about having difficulty falling asleep, and that got me thinking about my bedtime routines.</p><br>
+            <p>I think I started this sleep playlist back in 2019-ish, first on Spotify and now on Apple Music. It hasn't changed much, and at this point I'm not sure if the songs are
+            actually relaxing or I've just listened to them while getting ready for bed so many times that my brain associates them with sleeping.</p>
+            <p></p><br>
+            <iframe allow="autoplay *; encrypted-media *;" frameborder="0" height="450" style="width:100%;max-width:800px;overflow:hidden;background:transparent;" sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation" src="https://embed.music.apple.com/us/playlist/bedtime/pl.u-76oNkyeINDKN3r"></iframe>
+            <p><br>When I'm having particular trouble sleeping, or I'm taking a nap, I always put on an episode of <a href="https://www.themcelroy.family/podcasts/emptybowl/" target="_blank">
+            The Empty Bowl</a>. The two co-hosts discuss the latest news in the world of breakfast cereal, rate some cereals, and do some fan mail. It's calming and easy to tune back
+            in to whenever you find your thoughts are racing or anxious.</p><br>
+            <p>I had a period in 2020-2021 when I was meditating regularly, and I started to really enjoy body scans to help me relax in bed. I would do a slow body scan from the
+            top of my head down to my toes, then I would switch to imagining my body as a giant factory. In the Sophia Factory I still have my muscles and tendons and bones, but there's a 
+            lot of empty space between those and my skin, and that empty space has a complex interlacing web of catwalks on it. As I slowly move my way back up my body, tiny factory workers
+            in hard hats and safety vests check their clipboards and consult with each other. If everything looks up to snuff, they flip a switch and turn out the lights in that
+            small section of my body. Then they walk up the catwalks to the next section to perform their checks and turn off the lights, and that continues up my body until the
+            lights for the top of my forehead shut off and the little workers turn in for the night.</p><br>
+            <p>This week I am sleeping in the home I grew up in, though I'm in the guest bedroom so it's not a full childhood regression. It has thick full curtains and soft pillows
+            so I haven't needed to methodically close the Sophia Factory in a few days. But it's reassuring to know that I've always got my little guys in there ready to perform their
+            safety checks and operational procedures, and also it's nice to think about them geting a holiday break as well. No doubt the result of a hard-fought contract battle with
+            Sophia Factory management, as I have on good authority the factory was recently acquired by private equity :(</p>
+        `
+    },
+    {
         id: 2,
         slug: "welcome-post-2",
         title: "Welcome to my website!",

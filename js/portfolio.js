@@ -326,7 +326,7 @@ const PORTFOLIO_PROJECTS = [{
         id: "with-in",
         tag: "Sound Art Installation",
         title: 'with in',
-        subtitle: "An exploration of sociality through sound, sight, and time. Based on an algorithm that describes bird flocking patterns, this work bends the forces dictating behavior to continuously create new modes of interaction. Each time \'with in\' is run it develops in a unique way, such that each execution is different. This creation, sometimes sudden and other times gradual, is reflected in the modulation of a representative soundscape. The audience is both observer and disruptor as they exist inside of a generative process of building and breaking social connections. The work started every night at sundown and continued until sunrise, at which time the screen would be replaced with a countdown clock for the following sunset.'",
+        subtitle: "An exploration of sociality through sound, sight, and time. Based on an algorithm that describes bird flocking patterns, this work bends the forces dictating behavior to continuously create new modes of interaction. Each time \'with in\' is run it develops in a unique way, such that each execution is different. This creation, sometimes sudden and other times gradual, is reflected in the modulation of a representative soundscape. The audience is both observer and disruptor as they exist inside of a generative process of building and breaking social connections. The work started every night at sundown and continued until sunrise, at which time the screen would be replaced with a countdown clock for the following sunset.",
         sections: [{
                 title: "Video Player",
                 icon: "fa-video",
@@ -408,7 +408,7 @@ const PORTFOLIO_PROJECTS = [{
                     <div class="doc-text">
                         <p>Form: Live Performance</p>
                         <p>Completed: 2018</p>
-                        <p>Instrumentation: String Quartet, Three Sorpanos, Reel-to-Reel Tape Machine</p>
+                        <p>Instrumentation: String Quartet, Three Sopranos, Reel-to-Reel Tape Machine</p>
                         <p>Premiere: May, 2018</p>
                         <p>Performers: Mivos String Quartet, Camilla Tassi, Marielle Brady, Memory Apata</p>
                     </div>
@@ -480,9 +480,9 @@ const PORTFOLIO_PROJECTS = [{
                 content: `
                     <div class="score-preview-box">
                         <div class="score-info">
-                            <strong>Musical Score (PDF)</strong>
+                            <strong>Musical Score (png)</strong>
                         </div>
-                        <a href="files/introscore.png" target="_blank" class="badge-btn"><i class="fa-solid fa-file-pdf"></i> View / Download Score (PDF)</a>
+                        <a href="files/introscore.png" target="_blank" class="badge-btn"><i class="fa-solid fa-file-pdf"></i> View / Download Score (png)</a>
                     </div>
                 `
             },
