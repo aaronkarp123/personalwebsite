@@ -46,6 +46,7 @@ const BLOG_POSTS = [
             <p>I think I started this sleep playlist back in 2019-ish, first on Spotify and now on Apple Music. It hasn't changed much, and at this point I'm not sure if the songs are
             actually relaxing or I've just listened to them while getting ready for bed so many times that my brain associates them with sleeping.</p>
             <p></p><br>
+            <a href="https://music.apple.com/us/playlist/bedtime/pl.u-76oNkyeINDKN3r" target="_blank">bedtime playlist</a>
             <iframe allow="autoplay *; encrypted-media *;" frameborder="0" height="450" style="width:100%;max-width:800px;overflow:hidden;background:transparent;" sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation" src="https://embed.music.apple.com/us/playlist/bedtime/pl.u-76oNkyeINDKN3r"></iframe>
             <p><br>When I'm having particular trouble sleeping, or I'm taking a nap, I always put on an episode of <a href="https://www.themcelroy.family/podcasts/emptybowl/" target="_blank">
             The Empty Bowl</a>. The two co-hosts discuss the latest news in the world of breakfast cereal, rate some cereals, and do some fan mail. It's calming and easy to tune back
