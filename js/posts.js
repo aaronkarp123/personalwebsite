@@ -36,10 +36,10 @@ const BLOG_POSTS = [
         `
     }*/
     {
-        id: 3,
-        slug: "sleep-habits",
+        id: 4,
+        slug: "sleep-habit",
         title: "Sophia's Tips for Sure Slumbers",
-        date: "2026-11-28",
+        date: "2026-11-30",
         tags: [],
         content: `
             <p>I was talking with a friend recently about having difficulty falling asleep, and that got me thinking about my bedtime routines.</p><br>
