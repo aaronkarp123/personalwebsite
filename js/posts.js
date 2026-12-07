@@ -7,8 +7,8 @@
 
 const BLOG_POSTS = [
     {
-        id: 5,
-        slug: "city-builder",
+        id: 6,
+        slug: "city-dreams",
         title: "Dream Cities",
         date: "2026-12-07",
         tags: [],
